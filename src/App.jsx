@@ -2,16 +2,14 @@ import { Header } from "./components/Header";
 import { Note } from "./components/Note"
 import { Footer } from "./components/Footer";
 import { notes } from "./notes.js";
+import { CreateArea } from "./components/CreateArea.jsx";
 
 export function App() {
   return (
     <div>
       <Header />
-      {notes.map(noteItem => {
-        return (
-          <Note key={noteItem.key} title={noteItem.title} content={noteItem.content} />
-        )
-      })}
+      <CreateArea />
+      <Note key={1} title="Title" content="content" /> 
       <Footer />
     </div>
   )
